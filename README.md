@@ -4,6 +4,14 @@
 
 《飞驰之地》是一款拉力赛车游戏，目前处于公开测试阶段（Alpha 0.1），全部内容免费。
 
+## 爱发电
+
+Moterra《飞驰之地》已入驻爱发电，创作者 **ChefZC**，正在创作 Moterra 拟真赛车游戏：
+
+**<https://afdian.com/a/chefzc0815>**
+
+喜欢这个项目，可以在爱发电支持后续开发。
+
 ## 下载
 
 **[下载 MoterraSetup.exe](https://github.com/ChefDavid0815/moterra-launcher/releases/latest/download/MoterraSetup.exe)**（4 MB）
