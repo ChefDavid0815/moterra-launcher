@@ -6,7 +6,7 @@
 
 ## 下载
 
-**[下载 MoterraSetup.exe](https://github.com/ChefDavid0815/moterra-launcher/releases/latest/download/MoterraSetup.exe)**（3 MB）
+**[下载 MoterraSetup.exe](https://github.com/ChefDavid0815/moterra-launcher/releases/latest/download/MoterraSetup.exe)**（4 MB）
 
 运行安装程序，打开启动器，点“安装”。启动器会下载、校验并安装游戏（约 13 GB），全程不需要注册，也不需要 GitHub 账号。
 
@@ -24,6 +24,11 @@
 推荐一栏实际测试过的机型是 RTX 5090 笔记本，其余型号按同级性能列出。8 GB 与 12 GB 显存的显卡可能无法流畅运行，AMD 与 Intel 显卡尚未测试。
 
 ## 启动器功能
+
+![商店](images/store.jpg)
+
+- 商店分赛车和赛道两类，介绍页可以拖动查看挡位、转速、赛段路线和海拔；愿望单与购物车（付款尚未开放）
+- 邮箱验证码登录，设置昵称、车号、头像和简介；不登录也能下载和游玩
 
 ![下载页](images/download.jpg)
 
